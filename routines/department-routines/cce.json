@@ -1,9 +1,272 @@
 {
   "version": 1,
-  "updatedAt": 1797575457728,
+  "updatedAt": 1797575464140,
   "updatedBy": "s.atiqurrahman2003@gmail.com",
   "department": "cce",
   "routines": [
+    {
+      "id": "pub-1797575466619",
+      "semester": "5th Semester",
+      "session": "Autumn - 2026",
+      "branch": "5AM",
+      "gender": "male",
+      "academicYear": "2026",
+      "department": "cce",
+      "university": "International Islamic University Chittagong",
+      "room": null,
+      "periods": [
+        {
+          "name": "1st Period",
+          "start": "10:40 AM",
+          "end": "11:30 AM"
+        },
+        {
+          "name": "2nd Period",
+          "start": "11:30 AM",
+          "end": "12:20 PM"
+        },
+        {
+          "name": "3rd Period",
+          "start": "12:20 PM",
+          "end": "01:10 PM"
+        },
+        {
+          "name": "Lunch & Zuhr Prayer Break",
+          "start": "01:10 PM",
+          "end": "01:50 PM",
+          "isBreak": true
+        },
+        {
+          "name": "4th Period",
+          "start": "01:50 PM",
+          "end": "02:40 PM"
+        },
+        {
+          "name": "5th Period",
+          "start": "02:40 PM",
+          "end": "03:30 PM"
+        },
+        {
+          "name": "6th Period",
+          "start": "03:30 PM",
+          "end": "04:20 PM"
+        }
+      ],
+      "days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "courses": [
+        {
+          "code": "ACC-3501",
+          "title": "Financial and Managerial Accounting",
+          "teacher": "DSA",
+          "room": "DSA"
+        },
+        {
+          "code": "CCE-3509",
+          "title": "Computer Architecture",
+          "teacher": "Mr. Abu Noman Siddike",
+          "room": "ANS"
+        },
+        {
+          "code": "URED-3503",
+          "title": "Political Thoughts and Social Behavior",
+          "teacher": "Md. Mahmudul Arif",
+          "room": "MMA"
+        },
+        {
+          "code": "CCE-3505",
+          "title": "Database Management Systems",
+          "teacher": "Md. Hasan Shorif",
+          "room": "MHS"
+        },
+        {
+          "code": "CCE-3502",
+          "title": "Microprocessor and Assembly Language Sessional",
+          "teacher": "MTIK",
+          "room": "MTI"
+        },
+        {
+          "code": "MDP-3503",
+          "title": "Moral Development Program IV",
+          "teacher": "Prof. Engr. Md. Razu Ahmed",
+          "room": "RA"
+        },
+        {
+          "code": "CCE-3501",
+          "title": "Microprocessor and Assembly Language",
+          "teacher": "MTIK",
+          "room": "MTI"
+        },
+        {
+          "code": "CCE-3508",
+          "title": "System Analysis, Design and Development Sessional",
+          "teacher": "Abu Raihan Anchari Miskat",
+          "room": "ARAM"
+        },
+        {
+          "code": "CCE-3507",
+          "title": "System Analysis, Design and Development",
+          "teacher": "Abu Raihan Anchari Miskat",
+          "room": "ARAM"
+        },
+        {
+          "code": "CCE-3506",
+          "title": "Database Management Systems Sessional",
+          "teacher": "Md. Hasan Shorif",
+          "room": "MHS"
+        },
+        {
+          "code": "CCE-3511",
+          "title": "Electromagnetic Fields and Waves",
+          "teacher": "Dr. Md. Jahedul Islam",
+          "room": "DMJI"
+        },
+        {
+          "code": "CCE-3503",
+          "title": "Information Theory and Error Correction Coding",
+          "teacher": "Md. Nurnobi Chowdhury Saddam",
+          "room": "NCS"
+        }
+      ],
+      "slots": [
+        {
+          "day": "Wednesday",
+          "period": 3,
+          "course": "CCE-3511"
+        },
+        {
+          "day": "Wednesday",
+          "period": 4,
+          "course": "CCE-3503"
+        },
+        {
+          "day": "Wednesday",
+          "period": 5,
+          "course": "CCE-3503"
+        },
+        {
+          "day": "Wednesday",
+          "period": 2,
+          "course": "CCE-3511"
+        },
+        {
+          "day": "Wednesday",
+          "period": 0,
+          "course": "CCE-3506"
+        },
+        {
+          "day": "Wednesday",
+          "period": 1,
+          "course": "CCE-3506"
+        },
+        {
+          "day": "Tuesday",
+          "period": 0,
+          "course": "URED-3503"
+        },
+        {
+          "day": "Tuesday",
+          "period": 1,
+          "course": "CCE-3509"
+        },
+        {
+          "day": "Tuesday",
+          "period": 2,
+          "course": "CCE-3509"
+        },
+        {
+          "day": "Tuesday",
+          "period": 3,
+          "course": "CCE-3507"
+        },
+        {
+          "day": "Tuesday",
+          "period": 4,
+          "course": "CCE-3507"
+        },
+        {
+          "day": "Monday",
+          "period": 0,
+          "course": "CCE-3501"
+        },
+        {
+          "day": "Monday",
+          "period": 1,
+          "course": "CCE-3501"
+        },
+        {
+          "day": "Monday",
+          "period": 2,
+          "course": "CCE-3505"
+        },
+        {
+          "day": "Monday",
+          "period": 3,
+          "course": "CCE-3508"
+        },
+        {
+          "day": "Monday",
+          "period": 4,
+          "course": "CCE-3508"
+        },
+        {
+          "day": "Sunday",
+          "period": 0,
+          "course": "URED-3503"
+        },
+        {
+          "day": "Sunday",
+          "period": 1,
+          "course": "CCE-3505"
+        },
+        {
+          "day": "Sunday",
+          "period": 2,
+          "course": "CCE-3505"
+        },
+        {
+          "day": "Sunday",
+          "period": 3,
+          "course": "CCE-3502"
+        },
+        {
+          "day": "Sunday",
+          "period": 4,
+          "course": "CCE-3502"
+        },
+        {
+          "day": "Sunday",
+          "period": 5,
+          "course": "MDP-3503"
+        },
+        {
+          "day": "Saturday",
+          "period": 0,
+          "course": "ACC-3501"
+        },
+        {
+          "day": "Saturday",
+          "period": 1,
+          "course": "ACC-3501"
+        },
+        {
+          "day": "Saturday",
+          "period": 2,
+          "course": "CCE-3509"
+        }
+      ],
+      "publishedBy": {
+        "name": "SAYED ATIQUR RAHMAN"
+      },
+      "publishedAt": 1797575461925,
+      "published": true,
+      "isDraft": false
+    },
     {
       "id": "my-1787913929384",
       "semester": "5th Semester",
@@ -263,270 +526,7 @@
       "publishedBy": {
         "name": "s.atiqurrahman2003@gmail.com"
       },
-      "publishedAt": 1797575455640,
-      "published": true,
-      "isDraft": false
-    },
-    {
-      "id": "pub-1797575460181",
-      "semester": "5th Semester",
-      "session": "Autumn - 2026",
-      "branch": "5AM",
-      "gender": "male",
-      "academicYear": "2026",
-      "department": "cce",
-      "university": "International Islamic University Chittagong",
-      "room": null,
-      "periods": [
-        {
-          "name": "1st Period",
-          "start": "10:40 AM",
-          "end": "11:30 AM"
-        },
-        {
-          "name": "2nd Period",
-          "start": "11:30 AM",
-          "end": "12:20 PM"
-        },
-        {
-          "name": "3rd Period",
-          "start": "12:20 PM",
-          "end": "01:10 PM"
-        },
-        {
-          "name": "Lunch & Zuhr Prayer Break",
-          "start": "01:10 PM",
-          "end": "01:50 PM",
-          "isBreak": true
-        },
-        {
-          "name": "4th Period",
-          "start": "01:50 PM",
-          "end": "02:40 PM"
-        },
-        {
-          "name": "5th Period",
-          "start": "02:40 PM",
-          "end": "03:30 PM"
-        },
-        {
-          "name": "6th Period",
-          "start": "03:30 PM",
-          "end": "04:20 PM"
-        }
-      ],
-      "days": [
-        "Saturday",
-        "Sunday",
-        "Monday",
-        "Tuesday",
-        "Wednesday"
-      ],
-      "courses": [
-        {
-          "code": "ACC-3501",
-          "title": "Financial and Managerial Accounting",
-          "teacher": "DSA",
-          "room": "DSA"
-        },
-        {
-          "code": "CCE-3509",
-          "title": "Computer Architecture",
-          "teacher": "Mr. Abu Noman Siddike",
-          "room": "ANS"
-        },
-        {
-          "code": "URED-3503",
-          "title": "Political Thoughts and Social Behavior",
-          "teacher": "Md. Mahmudul Arif",
-          "room": "MMA"
-        },
-        {
-          "code": "CCE-3505",
-          "title": "Database Management Systems",
-          "teacher": "Md. Hasan Shorif",
-          "room": "MHS"
-        },
-        {
-          "code": "CCE-3502",
-          "title": "Microprocessor and Assembly Language Sessional",
-          "teacher": "MTIK",
-          "room": "MTI"
-        },
-        {
-          "code": "MDP-3503",
-          "title": "Moral Development Program IV",
-          "teacher": "Prof. Engr. Md. Razu Ahmed",
-          "room": "RA"
-        },
-        {
-          "code": "CCE-3501",
-          "title": "Microprocessor and Assembly Language",
-          "teacher": "MTIK",
-          "room": "MTI"
-        },
-        {
-          "code": "CCE-3508",
-          "title": "System Analysis, Design and Development Sessional",
-          "teacher": "Abu Raihan Anchari Miskat",
-          "room": "ARAM"
-        },
-        {
-          "code": "CCE-3507",
-          "title": "System Analysis, Design and Development",
-          "teacher": "Abu Raihan Anchari Miskat",
-          "room": "ARAM"
-        },
-        {
-          "code": "CCE-3506",
-          "title": "Database Management Systems Sessional",
-          "teacher": "Md. Hasan Shorif",
-          "room": "MHS"
-        },
-        {
-          "code": "CCE-3511",
-          "title": "Electromagnetic Fields and Waves",
-          "teacher": "Dr. Md. Jahedul Islam",
-          "room": "DMJI"
-        },
-        {
-          "code": "CCE-3503",
-          "title": "Information Theory and Error Correction Coding",
-          "teacher": "Md. Nurnobi Chowdhury Saddam",
-          "room": "NCS"
-        }
-      ],
-      "slots": [
-        {
-          "day": "Wednesday",
-          "period": 3,
-          "course": "CCE-3511"
-        },
-        {
-          "day": "Wednesday",
-          "period": 4,
-          "course": "CCE-3503"
-        },
-        {
-          "day": "Wednesday",
-          "period": 5,
-          "course": "CCE-3503"
-        },
-        {
-          "day": "Wednesday",
-          "period": 2,
-          "course": "CCE-3511"
-        },
-        {
-          "day": "Wednesday",
-          "period": 0,
-          "course": "CCE-3506"
-        },
-        {
-          "day": "Wednesday",
-          "period": 1,
-          "course": "CCE-3506"
-        },
-        {
-          "day": "Tuesday",
-          "period": 0,
-          "course": "URED-3503"
-        },
-        {
-          "day": "Tuesday",
-          "period": 1,
-          "course": "CCE-3509"
-        },
-        {
-          "day": "Tuesday",
-          "period": 2,
-          "course": "CCE-3509"
-        },
-        {
-          "day": "Tuesday",
-          "period": 3,
-          "course": "CCE-3507"
-        },
-        {
-          "day": "Tuesday",
-          "period": 4,
-          "course": "CCE-3507"
-        },
-        {
-          "day": "Monday",
-          "period": 0,
-          "course": "CCE-3501"
-        },
-        {
-          "day": "Monday",
-          "period": 1,
-          "course": "CCE-3501"
-        },
-        {
-          "day": "Monday",
-          "period": 2,
-          "course": "CCE-3505"
-        },
-        {
-          "day": "Monday",
-          "period": 3,
-          "course": "CCE-3508"
-        },
-        {
-          "day": "Monday",
-          "period": 4,
-          "course": "CCE-3508"
-        },
-        {
-          "day": "Sunday",
-          "period": 0,
-          "course": "URED-3503"
-        },
-        {
-          "day": "Sunday",
-          "period": 1,
-          "course": "CCE-3505"
-        },
-        {
-          "day": "Sunday",
-          "period": 2,
-          "course": "CCE-3505"
-        },
-        {
-          "day": "Sunday",
-          "period": 3,
-          "course": "CCE-3502"
-        },
-        {
-          "day": "Sunday",
-          "period": 4,
-          "course": "CCE-3502"
-        },
-        {
-          "day": "Sunday",
-          "period": 5,
-          "course": "MDP-3503"
-        },
-        {
-          "day": "Saturday",
-          "period": 0,
-          "course": "ACC-3501"
-        },
-        {
-          "day": "Saturday",
-          "period": 1,
-          "course": "ACC-3501"
-        },
-        {
-          "day": "Saturday",
-          "period": 2,
-          "course": "CCE-3509"
-        }
-      ],
-      "publishedBy": {
-        "name": "SAYED ATIQUR RAHMAN"
-      },
-      "publishedAt": 1797575455585,
+      "publishedAt": 1797575461716,
       "published": true,
       "isDraft": false
     }
