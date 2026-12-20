@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": 1789579793859,
-  "updatedBy": "eb263013@ugrad.iiuc.ac.bd",
+  "updatedAt": 1797749791353,
+  "updatedBy": "s.atiqurrahman2003@gmail.com",
   "departments": {
     "eb": {
       "1st Semester": [
@@ -34,6 +34,58 @@
           "title": "Fundamentals of Mathematical Economics",
           "teacher": "Joynal Uddin",
           "room": "503"
+        }
+      ]
+    },
+    "qsis": {
+      "7th Semester": [
+        {
+          "code": "QSM-4706",
+          "title": "Manahijul Mufassirin - 2 (مناهج المفسرين)",
+          "teacher": "Prof. Dr. B. M. Mofizur Rahman (Professor)",
+          "room": "MER"
+        },
+        {
+          "code": "QSM-4707",
+          "title": "Tafsire Tahlili - 2 (٢ -التفسير التحليلي)",
+          "teacher": "Dr. Md. Lutfur Rahman Al Azhari (Assistant Professor)",
+          "room": "DMLR"
+        },
+        {
+          "code": "QSM-4708",
+          "title": "At Tashriy Fil Quran wa Sunnah ( التشريع في القرآن و السنة)",
+          "teacher": "",
+          "room": ""
+        },
+        {
+          "code": "QSM-4709",
+          "title": "Ahkamul Quran ( أحكام القرآن-١)",
+          "teacher": "Mafujur Rahman (Lecturer)",
+          "room": "MRS"
+        },
+        {
+          "code": "QSM-4710",
+          "title": "Tafsir Bil Ma'sur ( التفسير بالمأثور)",
+          "teacher": "Prof. Dr. B. M. Mofizur Rahman (Professor)",
+          "room": "PDBM"
+        },
+        {
+          "code": "QSM-4711",
+          "title": "I'jajul Quran (إعجاز القرآن)",
+          "teacher": "Dr. Md. Shafiqur Rahman (Assistant Professor)",
+          "room": "DMSR"
+        },
+        {
+          "code": "QSM-4712",
+          "title": "Tafsir Mouduyii ( التفسير الموضوعي)",
+          "teacher": "Md. Ershadur Rahman (Assistant Professor)",
+          "room": "MER("
+        },
+        {
+          "code": "URIH-4701",
+          "title": "A survey of Islamic History and Culture",
+          "teacher": "Dr. Md. Shayeed Hossain (Assistant Professor)",
+          "room": "DMSH"
         }
       ]
     }
