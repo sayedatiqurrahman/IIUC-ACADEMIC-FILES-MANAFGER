@@ -1,0 +1,19 @@
+{
+  "department": "KH",
+  "updatedAt": "2027-01-01T17:23:23.489Z",
+  "members": [
+    {
+      "id": "cmyd9hhtv000008le8hu8veem",
+      "name": "Kamal Hossain",
+      "title": "Lab Attendant",
+      "email": null,
+      "phone": "01829803718",
+      "shortForm": "KH",
+      "memberType": "staff",
+      "sortOrder": 1,
+      "claimedBy": null,
+      "isCR": false,
+      "isVisible": false
+    }
+  ]
+}
