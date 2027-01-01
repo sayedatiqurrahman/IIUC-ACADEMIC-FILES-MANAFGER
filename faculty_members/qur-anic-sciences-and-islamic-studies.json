@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:45:52.012Z",
+  "updatedAt": "2027-01-01T17:47:13.293Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -284,6 +284,45 @@
       "shortForm": "KH",
       "memberType": "staff",
       "sortOrder": 27,
+      "claimedBy": null,
+      "isCR": false,
+      "isVisible": false
+    },
+    {
+      "id": "cmydac4b4000008jmqhwgdaok",
+      "name": "Mohammad Tofazzal Hossain Khan",
+      "title": "Senior Assistant Director",
+      "email": "mdtofazzal@yahoo.com",
+      "phone": "01714288210",
+      "shortForm": null,
+      "memberType": "staff",
+      "sortOrder": 28,
+      "claimedBy": null,
+      "isCR": false,
+      "isVisible": false
+    },
+    {
+      "id": "cmydac4td000108jmf3idy1bm",
+      "name": "Nizam Uddin",
+      "title": "Senior Lab Technician",
+      "email": "niz79_binu@yahoo.com, nizamiiuc1995@gmail.com",
+      "phone": "01811686831",
+      "shortForm": null,
+      "memberType": "staff",
+      "sortOrder": 29,
+      "claimedBy": null,
+      "isCR": false,
+      "isVisible": false
+    },
+    {
+      "id": "cmydac5ax000208jmzwy98a5z",
+      "name": "Nosaifa Sama Tazkya Fatama",
+      "title": "Administrative Officer",
+      "email": "tajkianusaifa@gmail.com",
+      "phone": "01843638369",
+      "shortForm": null,
+      "memberType": "staff",
+      "sortOrder": 30,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
