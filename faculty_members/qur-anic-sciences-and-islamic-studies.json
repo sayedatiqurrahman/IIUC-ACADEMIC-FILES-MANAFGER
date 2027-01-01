@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:45:30.787Z",
+  "updatedAt": "2027-01-01T17:45:42.101Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -284,19 +284,6 @@
       "shortForm": null,
       "memberType": "faculty",
       "sortOrder": 22,
-      "claimedBy": null,
-      "isCR": false,
-      "isVisible": false
-    },
-    {
-      "id": "cmtctvfl3000m04k1hzkwg246",
-      "name": "Nosaifa Sama Tazkya Fatama",
-      "title": "Administrative Officer",
-      "email": "tajkianusaifa@gmail.com",
-      "phone": "01843638369",
-      "shortForm": null,
-      "memberType": "faculty",
-      "sortOrder": 23,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
