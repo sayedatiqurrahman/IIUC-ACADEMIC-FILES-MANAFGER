@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:45:46.520Z",
+  "updatedAt": "2027-01-01T17:45:52.012Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -258,19 +258,6 @@
       "shortForm": null,
       "memberType": "faculty",
       "sortOrder": 20,
-      "claimedBy": null,
-      "isCR": false,
-      "isVisible": false
-    },
-    {
-      "id": "cmtctveof000k04k1cc7hcfb8",
-      "name": "Mohammad Tofazzal Hossain Khan",
-      "title": "Senior Assistant Director",
-      "email": "mdtofazzal@yahoo.com",
-      "phone": "01714288210",
-      "shortForm": null,
-      "memberType": "faculty",
-      "sortOrder": 21,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
