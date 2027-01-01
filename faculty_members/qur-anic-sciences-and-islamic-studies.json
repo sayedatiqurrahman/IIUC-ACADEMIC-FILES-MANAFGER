@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:45:42.101Z",
+  "updatedAt": "2027-01-01T17:45:46.520Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -271,19 +271,6 @@
       "shortForm": null,
       "memberType": "faculty",
       "sortOrder": 21,
-      "claimedBy": null,
-      "isCR": false,
-      "isVisible": false
-    },
-    {
-      "id": "cmtctvf4s000l04k1084w6ga8",
-      "name": "Nizam Uddin",
-      "title": "Senior Lab Technician",
-      "email": "niz79_binu@yahoo.com, nizamiiuc1995@gmail.com",
-      "phone": "01811686831",
-      "shortForm": null,
-      "memberType": "faculty",
-      "sortOrder": 22,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
