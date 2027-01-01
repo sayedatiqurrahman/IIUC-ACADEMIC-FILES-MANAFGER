@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:45:06.603Z",
+  "updatedAt": "2027-01-01T17:45:30.787Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -297,19 +297,6 @@
       "shortForm": null,
       "memberType": "faculty",
       "sortOrder": 23,
-      "claimedBy": null,
-      "isCR": false,
-      "isVisible": false
-    },
-    {
-      "id": "cmtctvg80000o04k1hodsxioc",
-      "name": "Kamal Hossain",
-      "title": "Lab Attendant",
-      "email": null,
-      "phone": "01829803718",
-      "shortForm": null,
-      "memberType": "faculty",
-      "sortOrder": 25,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
