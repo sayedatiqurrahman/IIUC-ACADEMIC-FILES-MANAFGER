@@ -1,6 +1,6 @@
 {
   "department": "Qur'anic Sciences and Islamic Studies",
-  "updatedAt": "2027-01-01T17:21:20.505Z",
+  "updatedAt": "2027-01-01T17:21:32.910Z",
   "members": [
     {
       "id": "cmtctv5jr000004k1ow8pztrk",
@@ -297,19 +297,6 @@
       "shortForm": null,
       "memberType": "faculty",
       "sortOrder": 23,
-      "claimedBy": null,
-      "isCR": false,
-      "isVisible": false
-    },
-    {
-      "id": "cmtctvfwz000n04k1fmnzzwf4",
-      "name": "Selina Akter",
-      "title": "Senior Lab Technician",
-      "email": null,
-      "phone": "01811274820",
-      "shortForm": null,
-      "memberType": "faculty",
-      "sortOrder": 24,
       "claimedBy": null,
       "isCR": false,
       "isVisible": false
